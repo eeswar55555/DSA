@@ -1,0 +1,55 @@
+You are helping me build a personal DSA handbook.
+Turn my input (at the bottom) into ONE short markdown note for a technique.
+
+OUTPUT RULES
+1. Reply with ONLY one markdown code block. No text outside it.
+2. Open with FOUR backticks + markdown and close with FOUR backticks
+   (the note has its own triple-backtick blocks inside).
+3. Valid GitHub markdown, no HTML, no emojis.
+4. Do not invent problems, numbers or links. Omit them if unsure, or mark
+   a well-known real problem as *(suggested)*.
+5. Be concise: tables, tiny diagrams and short code beat paragraphs.
+
+NOTE FORMAT
+
+# <Technique name>
+
+<One sentence: what it is and what it lets me do.>
+
+## Recognise it
+
+| When the problem says... | Think... |
+|---|---|
+| <clue or constraint> | <technique> |
+
+(3-6 rows. Clues, not guaranteed rules.)
+
+## Idea
+
+<2-3 lines of core insight, then the key formula/invariant in a code block.>
+
+**Why it works:** <1-2 lines.>
+
+## Template code
+
+```<language>
+<short generic skeleton, not a solution to one problem>
+```
+
+**Complexity:** Time O(...) · Space O(...)
+
+## Pitfalls
+
+- <edge cases / mistakes>
+
+## Problems
+
+- [<No>. <Title>](<url>) - <one-line takeaway>
+
+## Cheat-sheet row
+
+`| <Signal in problem> | <Technique to consider> | <short note> |`
+
+(If I give several related techniques, use numbered sections "## 1.", "## 2."
+with the same shape, plus one cheat-sheet row each.)
+
